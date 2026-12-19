@@ -66,7 +66,7 @@ It is designed for people who:
      Switch your computer's WiFi to the Xteink X4 hotspot.
   
   3. **Open the extension**  
-     Click the **Send to X4** icon in the Chrome toolbar.
+     Click the **Send to X4** icon in the Chrome toolbar, or press `Alt+Shift+X` (`Option+Shift+X` on Mac). You can change the shortcut in your browser's extension shortcut settings.
   
   4. **Send**  
      Click **Send to X4** to upload the EPUB, or **Download** to save it locally.

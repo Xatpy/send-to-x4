@@ -68,6 +68,9 @@ class PopupController {
             this.checkDevice(),
             this.refreshQueue()
         ]);
+
+        // Let Enter send the article, unless the user is already using another control
+        if (document.activeElement === document.body) this.ui.elements.sendBtn.focus();
     }
 
     async loadSettings() {
